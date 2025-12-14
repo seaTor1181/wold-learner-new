@@ -1,0 +1,4 @@
+[
+  {"id":"cat_en","lang_src":"en","lang_tgt":"he","text_src":"cat","text_tgt":"חתול","audio_src":"/audio/words/cat_v2.mp3","audio_tgt":"/audio/words/חתול_v1.mp3","image":"/img/words/cat.png","example_src":"The cat is sleeping.","example_tgt":"החתול ישן.","tags":["animals","beginner"],"sr_bucket":2},
+  {"id":"dog_en","lang_src":"en","lang_tgt":"he","text_src":"dog","text_tgt":"כלב","audio_src":"/audio/words/dog_v1.mp3","audio_tgt":"/audio/words/כלב_v1.mp3","image":"/img/words/dog.png","example_src":"The dog runs.","example_tgt":"הכלב רץ.","tags":["animals"],"sr_bucket":2}
+]

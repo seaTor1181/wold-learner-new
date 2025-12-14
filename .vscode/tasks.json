@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Wold: Full Code Review",
+      "type": "shell",
+      "command": "node tools/review.js",
+      "problemMatcher": []
+    }
+  ]
+}
